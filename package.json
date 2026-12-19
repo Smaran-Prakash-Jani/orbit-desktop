@@ -4,7 +4,7 @@
   "description": "Your machine, understood. A glass desktop control center for Linux and Windows.",
   "main": "desktop/main.cjs",
   "author": "Orbit contributors",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/Smaran-Prakash-Jani/orbit-desktop",
   "desktopName": "io.github.Smaran_Prakash_Jani.orbit-desktop.desktop",
   "scripts": {

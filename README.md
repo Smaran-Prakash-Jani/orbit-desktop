@@ -131,4 +131,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and the [validation record](docs/VALIDATI
 
 ## License
 
-MIT. Built with Electron and systeminformation. The diagnostic approach grows from the local Linux Doctor project; Orbit is a separate implementation.
+All rights reserved. See [LICENSE](LICENSE). Built with Electron and systeminformation. The diagnostic approach grows from the local Linux Doctor project; Orbit is a separate implementation.
